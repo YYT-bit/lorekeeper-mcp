@@ -18,7 +18,7 @@ dependencies = [
     "click>=8.1.0",
     "edn-format>=0.7.5",
     "pymilvus>=2.4.0",
-    "sentence-transformers>=2.2.0",
+    "sentence-transformers>=5.6.0",
     # milvus-lite 仅在非 Windows 平台可用（Windows 无 wheel）
     "milvus-lite>=2.4.0; sys_platform != 'win32'",
 ]
